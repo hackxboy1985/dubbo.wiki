@@ -36,10 +36,12 @@
 <a id="文档" class="anchor" href="#%E6%96%87%E6%A1%A3" aria-hidden="true"><span class="octicon octicon-link"></span></a>文档</h1>
 
 <ul>
-<li><a href="User+Guide-zh.htm">用户指南</a></li>
-<li><a href="Developer+Guide-zh.htm">开发指南</a></li>
-<li><a href="Administrator+Guide-zh.htm">管理指南</a></li>
-<li><a href="FAQ-zh.htm">常见问题</a></li>
+
+<li><a href="http://shiyanjun.cn/archives/325.html">概要及架构介绍</a></li>
+<li><a href="http://dubbo.io/User+Guide-zh.htm">用户指南</a></li>
+<li><a href="http://dubbo.io/Developer+Guide-zh.htm">开发指南</a></li>
+<li><a href="http://dubbo.io/Administrator+Guide-zh.htm">管理指南</a></li>
+<li><a href="http://dubbo.io/FAQ-zh.htm">常见问题</a></li>
 </ul>
 
 <a href="http://click.aliyun.com/m/4337/"><img src="aliyun.jpg" alt="阿里云" /></a>
